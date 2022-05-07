@@ -23,7 +23,7 @@ apt install python3 python3-pip python3-venv
 pip3 install click matplotlib numpy
 ```
 
-## ~/.dput.cf
+`~/.dput.cf`
 
 ```
 [stftpitchshift]
@@ -32,4 +32,12 @@ method = ftp
 incoming = ~jurihock/stftpitchshift
 login = jurihock
 allow_unsigned_uploads = 0
+```
+
+## Publish
+
+```
+./ubuntu.sh
+debsign build-debian/stftpitchshift_<version>_source.changes
+dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
