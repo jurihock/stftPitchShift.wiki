@@ -47,3 +47,9 @@ allow_unsigned_uploads = 0
 debsign build-debian/stftpitchshift_<version>_source.changes
 dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
+
+## VCPKG
+
+```
+export VCPKG_FORCE_SYSTEM_BINARIES=arm
+```
