@@ -53,7 +53,12 @@ dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
 export VCPKG_FORCE_SYSTEM_BINARIES=arm
 
+git clone https://github.com/microsoft/vcpkg.git /opt/vcpkg
+/opt/vcpkg/bootstrap-vcpkg.sh
 /opt/vcpkg/vcpkg integrate install
 
--DCMAKE_TOOLCHAIN_FILE=/opt/vcpkg/scripts/buildsystems/vcpkg.cmake
+/opt/vcpkg/vcpkg install stftpitchshift
+
+cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=/opt/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake --build build
 ```
