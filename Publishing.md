@@ -34,10 +34,13 @@ login = jurihock
 allow_unsigned_uploads = 0
 ```
 
+`gpg --import ...`
+
 ## Publish
 
 ```
 ./ubuntu.sh
+
 debsign build-debian/stftpitchshift_<version>_source.changes
 dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
