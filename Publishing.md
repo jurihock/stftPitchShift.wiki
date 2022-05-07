@@ -1,5 +1,20 @@
 # Launchpad
 
+## Docker
+
+```
+docker pull ubuntu:latest
+docker run -v <host>:<container> -dit --name=ubuntu ubuntu:latest
+docker exec -it ubuntu bash
+```
+
+## Setup
+
+```
+apt update
+apt upgrade
+```
+
 ```
 apt install mc multitail nano vim
 apt install build-essential cmake debhelper devscripts git
@@ -8,5 +23,13 @@ apt install python3 python3-pip python3-venv
 pip3 install click matplotlib numpy
 ```
 
+## ~/.dput.cf
+
 ```
+[stftpitchshift]
+fqdn = ppa.launchpad.net
+method = ftp
+incoming = ~jurihock/stftpitchshift
+login = jurihock
+allow_unsigned_uploads = 0
 ```
