@@ -16,6 +16,8 @@ apt upgrade
 ```
 
 ```
+apt install software-properties-common
+
 apt install mc multitail nano vim
 apt install build-essential cmake debhelper devscripts git
 
