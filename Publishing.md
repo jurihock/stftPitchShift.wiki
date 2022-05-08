@@ -53,7 +53,7 @@ debsign build-debian/stftpitchshift_<version>_source.changes
 dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
 
-# VCPKG
+# Vcpkg
 
 ```
 export VCPKG_FORCE_SYSTEM_BINARIES=arm
