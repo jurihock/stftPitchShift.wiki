@@ -1,5 +1,3 @@
-# Launchpad
-
 ## Docker
 
 ```
@@ -8,25 +6,28 @@ docker run -v <host>:<container> -dit --name=ubuntu ubuntu:latest
 docker exec -it ubuntu bash
 ```
 
-## Setup
-
 ```
-apt update
-apt upgrade
-```
+apt update && apt upgrade
 
-```
-apt install software-properties-common
-
-apt install mc multitail nano vim
-apt install curl zip unzip tar
+apt install mc nano
+apt install curl tar unzip zip
 apt install build-essential cmake debhelper devscripts git ninja-build
 
 apt install python3 python3-pip python3-venv
 pip3 install click matplotlib numpy
 ```
 
-`~/.dput.cf`
+# Launchpad
+
+## Setup
+
+Required for `add-apt-repository`:
+
+```
+apt install software-properties-common
+```
+
+Content of `~/.dput.cf`:
 
 ```
 [stftpitchshift]
@@ -36,6 +37,8 @@ incoming = ~jurihock/stftpitchshift
 login = jurihock
 allow_unsigned_uploads = 0
 ```
+
+Import GPG private key:
 
 `gpg --import ...`
 
