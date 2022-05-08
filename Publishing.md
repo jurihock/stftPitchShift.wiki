@@ -1,8 +1,8 @@
-## Docker
+# Docker
 
 ```
 docker pull ubuntu:latest
-docker run -v <host>:<container> -dit --name=ubuntu ubuntu:latest
+docker run -v <host>:<dock> -dit --name=ubuntu ubuntu:latest
 docker exec -it ubuntu bash
 ```
 
@@ -46,7 +46,9 @@ Import GPG private key:
 
 ```
 ./ubuntu.sh
+```
 
+```
 debsign build-debian/stftpitchshift_<version>_source.changes
 dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 ```
@@ -55,13 +57,21 @@ dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 
 ```
 export VCPKG_FORCE_SYSTEM_BINARIES=arm
+```
 
+```
 git clone https://github.com/microsoft/vcpkg.git /opt/vcpkg
 /opt/vcpkg/bootstrap-vcpkg.sh
 /opt/vcpkg/vcpkg integrate install
+```
 
+```
+/opt/vcpkg/vcpkg remove stftpitchshift
 /opt/vcpkg/vcpkg install stftpitchshift
+/opt/vcpkg/vcpkg install stftpitchshift --head
+```
 
+```
 cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=/opt/vcpkg/scripts/buildsystems/vcpkg.cmake
 cmake --build build
 ```
