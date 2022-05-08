@@ -56,6 +56,11 @@ dput stftpitchshift build-debian/stftpitchshift_<version>_source.changes
 # Vcpkg
 
 ```
+apt purge --auto-remove cmake
+pip3 install --upgrade cmake
+```
+
+```
 export VCPKG_FORCE_SYSTEM_BINARIES=arm
 ```
 
