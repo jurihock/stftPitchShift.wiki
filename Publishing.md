@@ -85,3 +85,15 @@ git clone https://github.com/microsoft/vcpkg.git /opt/vcpkg
 cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=/opt/vcpkg/scripts/buildsystems/vcpkg.cmake
 cmake --build build
 ```
+
+# Homebrew
+
+```
+brew install --build-from-source --verbose --debug stftpitchshift
+brew test --verbose --debug stftpitchshift
+brew remove stftpitchshift
+```
+
+```
+brew audit --new-formula stftpitchshift
+```
