@@ -77,6 +77,11 @@ git clone https://github.com/microsoft/vcpkg.git /opt/vcpkg
 ```
 
 ```
+/opt/vcpkg/vcpkg x-add-version --all
+/opt/vcpkg/vcpkg x-add-version stftpitchshift --overwrite-version
+```
+
+```
 cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=/opt/vcpkg/scripts/buildsystems/vcpkg.cmake
 cmake --build build
 ```
