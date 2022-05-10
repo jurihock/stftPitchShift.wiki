@@ -66,19 +66,21 @@ export VCPKG_FORCE_SYSTEM_BINARIES=arm
 
 ```
 git clone https://github.com/microsoft/vcpkg.git /opt/vcpkg
-/opt/vcpkg/bootstrap-vcpkg.sh
-/opt/vcpkg/vcpkg integrate install
+cd /opt/vcpkg
+
+./bootstrap-vcpkg.sh
+./vcpkg integrate install
 ```
 
 ```
-/opt/vcpkg/vcpkg remove stftpitchshift
-/opt/vcpkg/vcpkg install stftpitchshift
-/opt/vcpkg/vcpkg install stftpitchshift --head
+./vcpkg remove stftpitchshift
+./vcpkg install stftpitchshift
+./vcpkg install stftpitchshift --head
 ```
 
 ```
-/opt/vcpkg/vcpkg x-add-version --all
-/opt/vcpkg/vcpkg x-add-version stftpitchshift --overwrite-version
+./vcpkg x-add-version --all
+./vcpkg x-add-version stftpitchshift --overwrite-version
 ```
 
 ```
